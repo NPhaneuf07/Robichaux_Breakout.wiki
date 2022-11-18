@@ -11,5 +11,3 @@
 > ## Other Documentation Pages
 > 
 > - [Puck](https://noahrobichaux.github.io/Robichaux_Breakout/docs/puck)
-
-***

@@ -6,8 +6,3 @@
 >
 > The title uses the Text Mesh Pro asset and the font Zekton (located in the [_zekton font_](https://github.com/NoahRobichaux/Robichaux_Breakout/tree/master/Assets/Sci-Fi%20UI/_SciFi_GUISkin_/Skin_Assets/font) folder) from the Sci-Fi GUI Skin asset collection from the Unity Asset Store (located in [_Sci-Fi GUI_](https://github.com/NoahRobichaux/Robichaux_Breakout/tree/master/Assets/Sci-Fi%20UI)).
 
-***
-
-> ## Other Documentation Pages
-> 
-> - [Puck](https://noahrobichaux.github.io/Robichaux_Breakout/docs/puck)

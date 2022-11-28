@@ -1,7 +1,5 @@
 # Player Controller
 
->
-> ## Info
 > 
 > The [Player Controller](https://github.com/NoahRobichaux/Robichaux_Breakout/blob/master/Assets/Scripts/PlayerController.cs) is a script that controls the player's movement along the x axis. 
 > 
